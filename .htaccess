@@ -1,0 +1,12 @@
+# Seguridad básica en producción (Apache)
+Options -Indexes
+
+# Proteger archivos sensibles y scripts SQL de acceso público directo
+<FilesMatch "^\.env|\.sql$|\.bak$|\.log$|Dockerfile">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(\.git|sql)/ - [F,L]
+</IfModule>

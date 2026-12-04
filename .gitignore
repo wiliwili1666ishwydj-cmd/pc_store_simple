@@ -1,0 +1,25 @@
+# Variables de entorno y credenciales locales
+.env
+.env.*
+!.env.example
+
+# Respaldos locales y archivos temporales
+sql/respaldo_*.sql
+*.log
+*.tmp
+*.bak
+
+# Comprobantes cargados por usuarios (se conserva solo la estructura de carpeta)
+uploads/comprobantes/*
+!uploads/comprobantes/.gitkeep
+
+# Dependencias regenerables (si se instalaran localmente)
+vendor/
+node_modules/
+
+# Archivos de sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

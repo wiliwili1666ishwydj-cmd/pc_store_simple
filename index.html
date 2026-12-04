@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS PC | Iniciar sesión</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="css/estilos.css">
+
+</head>
+
+<body class="login-body">
+
+    <div class="login-card">
+
+        <h2 class="text-center">NEXUS PC</h2>
+
+        <p class="text-center text-secondary mb-4">
+            Sistema de venta de componentes
+        </p>
+
+        <div id="mensaje"></div>
+
+        <form id="formLogin">
+
+            <div class="mb-3">
+
+                <label
+                    for="usuario"
+                    class="form-label">
+                    Usuario o alias
+                </label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    id="usuario"
+                    required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label
+                    for="clave"
+                    class="form-label">
+                    Contraseña
+                </label>
+
+                <input
+                    type="password"
+                    class="form-control"
+                    id="clave"
+                    required>
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn btn-primary w-100">
+                Iniciar sesión
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="js/funciones.js"></script>
+
+</body>
+
+</html>

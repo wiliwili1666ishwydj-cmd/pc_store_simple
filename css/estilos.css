@@ -1,0 +1,360 @@
+:root {
+    --fondo: #07111f;
+    --fondo-secundario: #0b1728;
+    --panel: #101d31;
+    --panel-claro: #142640;
+    --azul: #0d8df0;
+    --azul-claro: #24b8ff;
+    --cyan: #31d7ff;
+    --texto: #edf7ff;
+    --texto-secundario: #9bb1c8;
+    --borde: #25415f;
+    --rojo: #dc3545;
+    --amarillo: #ffc107;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(circle at top, #102b4a 0%, #081524 38%, #050b13 100%);
+    background-attachment: fixed;
+    color: var(--texto);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.navbar {
+    background: rgba(6, 16, 29, 0.97) !important;
+    border-bottom: 1px solid rgba(49, 215, 255, 0.25);
+    box-shadow: 0 4px 22px rgba(0, 0, 0, 0.35);
+    padding-top: 13px;
+    padding-bottom: 13px;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar-brand::before {
+    content: "◈";
+    margin-right: 9px;
+    color: var(--cyan);
+    text-shadow: 0 0 10px var(--cyan);
+}
+
+.navbar .nav-link,
+.navbar-text {
+    color: #c7d8e8 !important;
+}
+
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+    background: rgba(13, 141, 240, 0.12);
+    border-radius: 6px;
+}
+
+.page-title {
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.page-title::after,
+.login-card h2::after {
+    content: "";
+    display: block;
+    width: 58px;
+    height: 3px;
+    margin-top: 10px;
+    background: linear-gradient(90deg, var(--azul), var(--cyan));
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(49, 215, 255, 0.45);
+}
+
+.login-card h2::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card,
+.login-card,
+.bienvenida {
+    background: linear-gradient(145deg, rgba(16, 29, 49, 0.98), rgba(8, 17, 30, 0.98));
+    color: var(--texto);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.login-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 38px;
+    border-top: 2px solid var(--cyan);
+    box-shadow:
+        0 20px 55px rgba(0, 0, 0, 0.5),
+        0 0 22px rgba(13, 141, 240, 0.09);
+}
+
+.bienvenida {
+    padding: 30px;
+    border-left: 4px solid var(--cyan);
+}
+
+.form-label {
+    color: #c8d9e9;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    background: #eaf3ff;
+    color: #102033;
+    border: 1px solid #9eb7d0;
+    border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #ffffff;
+    color: #102033;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 0.2rem rgba(49, 215, 255, 0.14);
+}
+
+.btn {
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0879ce, #0da8ef);
+    border-color: #19b8f6;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0b8ee9, #1bc2ff);
+    border-color: var(--cyan);
+}
+
+.btn-secondary {
+    background: #44566c;
+    border-color: #5c718b;
+}
+
+.btn-warning {
+    background: #e0a800;
+    border-color: #ffc107;
+    color: #151515;
+}
+
+.btn-danger {
+    background: #c63748;
+    border-color: #e84c5e;
+}
+
+.table-responsive {
+    border: 1px solid #24425f;
+    border-radius: 9px;
+}
+
+.table {
+    margin-bottom: 0;
+    --bs-table-bg: transparent;
+    --bs-table-color: #dceaf6;
+    --bs-table-border-color: #223a53;
+}
+
+.table thead th {
+    background: #132b46 !important;
+    color: #7de5ff !important;
+    border-color: #2a506d !important;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    background: #0d192a !important;
+    color: #dce8f3 !important;
+    border-color: #1e354d !important;
+    vertical-align: middle;
+}
+
+.table tbody tr:nth-child(even) td {
+    background: #102037 !important;
+}
+
+.table tbody tr:hover td {
+    background: #16304e !important;
+}
+
+h5 {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.text-secondary {
+    color: var(--texto-secundario) !important;
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+
+    .login-card {
+        padding: 26px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+}
+
+/* ===== ESTILOS PARA MÓDULOS DE VENTAS Y COMPRAS ===== */
+.badge-moneda {
+    background: rgba(13, 141, 240, 0.18);
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.producto-card {
+    background: linear-gradient(145deg, rgba(20, 38, 64, 0.95), rgba(11, 23, 40, 0.98));
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--azul-claro);
+    box-shadow: 0 8px 20px rgba(13, 141, 240, 0.18);
+}
+
+.resumen-total-box {
+    background: rgba(7, 17, 31, 0.85);
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--cyan);
+    border-radius: 9px;
+}
+
+.pago-box {
+    background: rgba(11, 23, 40, 0.9);
+    border: 1px solid #24425f;
+    border-radius: 9px;
+}
+
+.aviso-simulacion {
+    background: rgba(13, 141, 240, 0.12);
+    border: 1px solid rgba(49, 215, 255, 0.35);
+    border-radius: 7px;
+    padding: 10px 12px;
+    font-size: 0.85rem;
+    color: #dceaf6;
+}
+
+code {
+    color: var(--cyan);
+    background: rgba(49, 215, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Badges distintivos para bancos mexicanos en detección de tarjetas */
+.badge-tarjeta-bbva {
+    background-color: #072146 !important;
+    border: 1px solid #2dcccd;
+    color: #ffffff !important;
+}
+
+.badge-tarjeta-banorte {
+    background-color: #eb0029 !important;
+    color: #ffffff !important;
+}
+
+.badge-tarjeta-banamex {
+    background-color: #004785 !important;
+    border: 1px solid #ef3340;
+    color: #ffffff !important;
+}
+
+.badge-tarjeta-bancoppel {
+    background-color: #ffd100 !important;
+    color: #00338d !important;
+    font-weight: 700;
+}
+
+.badge-tarjeta-azteca {
+    background-color: #009739 !important;
+    color: #ffffff !important;
+}
+
+.badge-tarjeta-santander {
+    background-color: #ec0000 !important;
+    border: 1px solid #ffffff;
+    color: #ffffff !important;
+}
+
+/* ===== ESTILOS PARA REPORTES, DEVOLUCIONES Y GARANTÍAS ===== */
+.kpi-card {
+    background: linear-gradient(145deg, rgba(16, 33, 56, 0.96), rgba(9, 20, 36, 0.98));
+    border: 1px solid var(--borde);
+    border-top: 3px solid var(--azul-claro);
+    border-radius: 10px;
+}
+
+.kpi-card.kpi-neto {
+    border-top: 3px solid #20c997;
+    background: linear-gradient(145deg, rgba(15, 45, 58, 0.96), rgba(9, 24, 38, 0.98));
+}
+
+.chart-container {
+    max-height: 330px;
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+@media print {
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+    .no-print {
+        display: none !important;
+    }
+    .card, .kpi-card {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border: 1px solid #cccccc !important;
+        box-shadow: none !important;
+    }
+    .table thead th, .table tbody td {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border-color: #cccccc !important;
+    }
+    .text-white, .text-light, .text-info, .text-secondary, h1, h5 {
+        color: #000000 !important;
+    }
+}
