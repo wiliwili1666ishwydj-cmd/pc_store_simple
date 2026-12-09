@@ -125,7 +125,7 @@ DROP TABLE IF EXISTS `devoluciones`;
 /*!40101 SET character_set_client = utf8mb4 */;
 CREATE TABLE `devoluciones` (
   `id_devolucion` int(11) NOT NULL AUTO_INCREMENT,
-  `folio_devolucion` varchar(30) NOT NULL,
+  `folio_devolucion` varchar(50) NOT NULL,
   `id_venta` int(11) NOT NULL,
   `id_detalle` int(11) NOT NULL,
   `id_producto` int(11) DEFAULT NULL,
@@ -175,7 +175,7 @@ DROP TABLE IF EXISTS `garantias`;
 /*!40101 SET character_set_client = utf8mb4 */;
 CREATE TABLE `garantias` (
   `id_garantia` int(11) NOT NULL AUTO_INCREMENT,
-  `folio_garantia` varchar(30) NOT NULL,
+  `folio_garantia` varchar(50) NOT NULL,
   `id_venta` int(11) NOT NULL,
   `id_detalle` int(11) NOT NULL,
   `id_producto` int(11) DEFAULT NULL,
